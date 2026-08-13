@@ -67,6 +67,6 @@ Analytics engineering project using dbt for modular SQL transformations, testing
 
 📧 Email: [srikanthgundoju8@gmail.com](mailto:srikanthgundoju8@gmail.com)
 
-💼 LinkedIn: Add your LinkedIn profile link here
+💼 LinkedIn: www.linkedin.com/in/srikanthgundoju9
 
 ⭐ Feel free to explore my repositories and connect with me!
